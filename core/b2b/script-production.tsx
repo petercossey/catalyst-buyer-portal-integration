@@ -13,7 +13,13 @@ interface Props {
   cartId?: string | null;
 }
 
-export function ScriptProduction({ cartId, storeHash, channelId, token, environment }: Props) {
+export function ScriptProduction({
+  cartId,
+  storeHash,
+  channelId,
+  token,
+  environment,
+}: Props) {
   useB2BAuth(token);
   useB2BCart(cartId);
 
@@ -35,7 +41,7 @@ export function ScriptProduction({ cartId, storeHash, channelId, token, environm
         data-channelid={channelId}
         data-environment={environment}
         data-storehash={storeHash}
-        src={'https://microapps.bigcommerce.com/b2b-buyer-portal/headless.js'}
+        src="https://microapps.bigcommerce.com/b2b-buyer-portal/headless.js"
         type="module"
       />
     </>
